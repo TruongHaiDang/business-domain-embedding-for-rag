@@ -1,0 +1,8 @@
+name: hotel
+description: Fictional Vietnamese demo only - Hotel requirement matching in fictional towns
+language: vi
+task: entity_retrieval
+corpus: corpus.jsonl
+train: train.jsonl
+val: val.jsonl
+test: test.jsonl

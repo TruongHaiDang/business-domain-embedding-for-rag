@@ -1,0 +1,2 @@
+{"id":"q1","query":"Tôi đến lấy hàng chiều thứ Tư được đến mấy giờ?","positives":["d1"],"negatives":["d2"],"category":"Giờ mở cửa"}
+{"id":"q2","query":"Đến quầy thì cần trình gì?","positives":["d3"]}

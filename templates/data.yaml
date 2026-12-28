@@ -1,0 +1,8 @@
+name: support_demo
+description: Fictional pickup service. Replace every record before use.
+language: vi
+task: qa_retrieval
+corpus: corpus.jsonl
+train: train.jsonl
+val: val.jsonl
+test: test.jsonl

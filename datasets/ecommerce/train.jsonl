@@ -1,0 +1,17 @@
+{"id": "e01", "category": "Đổi trả", "query": "Em mới lấy áo mà tay quá bó, đổi lên L được chứ?", "positives": ["doi"], "negatives": ["size", "tra"]}
+{"id": "e02", "category": "Đổi trả", "query": "Không còn thích màu đã mua, trả lại ai trả cước?", "positives": ["tra"], "negatives": ["loi", "doi"]}
+{"id": "e03", "category": "Đổi trả", "query": "Vừa mở gói đã thấy bung chỉ, lấy lại hết tiền được không?", "positives": ["loi"], "negatives": ["bh", "tra"]}
+{"id": "e04", "category": "Thanh toán", "query": "Đã có xác nhận trả rồi, bao giờ ngân hàng cộng tiền?", "positives": ["hoan"], "negatives": ["loi"]}
+{"id": "e05", "category": "Tư vấn", "query": "Shop cần số đo gì để chọn áo vừa người?", "positives": ["size"], "negatives": ["doi"]}
+{"id": "e06", "category": "Tư vấn", "query": "Đi dạo mùa hè nên mặc mẫu nào đỡ bí?", "positives": ["vai"], "negatives": ["cham"]}
+{"id": "e07", "category": "Vận chuyển", "query": "Mua bao nhiêu thì không mất tiền ship thường?", "positives": ["ship"], "negatives": ["nhanh"]}
+{"id": "e08", "category": "Vận chuyển", "query": "Có gói nào tới nhà trong chiều nay ở nội thành?", "positives": ["nhanh"], "negatives": ["ship"]}
+{"id": "e09", "category": "Thanh toán", "query": "Mua một triệu có được đưa tiền cho shipper không?", "positives": ["cod"], "negatives": ["the"]}
+{"id": "e10", "category": "Thanh toán", "query": "Có cách nào quét mã trả trước không?", "positives": ["the"], "negatives": ["cod"]}
+{"id": "e11", "category": "Bảo hành", "query": "Khóa áo gió kẹt sau hai tháng, shop sửa thế nào?", "positives": ["bh"], "negatives": ["loi"]}
+{"id": "e12", "category": "Đơn hàng", "query": "Bấm nhầm đặt hai lần, đơn còn ở shop thì bỏ bớt ở đâu?", "positives": ["huy"], "negatives": ["chan"]}
+{"id": "e13", "category": "Đơn hàng", "query": "Bên giao lấy đồ rồi mà muốn dừng đơn thì sao?", "positives": ["chan"], "negatives": ["huy"]}
+{"id": "e14", "category": "Đơn hàng", "query": "Ghi sai số nhà nhưng hàng chưa đi, cần gửi gì để sửa?", "positives": ["diachi"], "negatives": ["huy"]}
+{"id": "e15", "category": "Vận chuyển", "query": "Tra xem bưu tá đi đến đâu ở mục nào?", "positives": ["theodoi"]}
+{"id": "e16", "category": "Tư vấn", "query": "Phơi áo Gió ra sao cho lâu bạc?", "positives": ["cham"], "negatives": ["vai"]}
+{"id": "e17", "category": "Thanh toán", "query": "Shop có những hình thức thanh toán nào trước hoặc lúc giao?", "positives": ["cod", "the"], "negatives": ["hoan"]}

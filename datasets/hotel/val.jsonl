@@ -1,0 +1,6 @@
+{"id": "t18", "category": "Bờ hồ", "query": "Tìm mọi phòng bốn người hướng hồ dưới một triệu.", "positives": ["h01", "h02"], "negatives": ["h04"]}
+{"id": "t19", "category": "Phố cổ", "query": "Nhà có người dùng xe lăn, ở phố cổ bốn người dưới một triệu.", "positives": ["h07"], "negatives": ["h08"]}
+{"id": "t20", "category": "Bãi Đông", "query": "Cặp đôi đi biển cần chỗ có hồ bơi và bao ăn sáng.", "positives": ["h09"], "negatives": ["h10"]}
+{"id": "t21", "category": "Đồi Thông", "query": "Ngủ hai người ngắm núi có ban công, giá không quá 900 nghìn.", "positives": ["h13", "h14"], "negatives": ["h15"]}
+{"id": "t22", "category": "Bãi Đông", "query": "Chỗ ở gần Bãi Đông có hồ bơi cho gia đình đem theo mèo.", "positives": ["h12"], "negatives": ["h11"]}
+{"id": "t23", "category": "Phố cổ", "query": "Hai khách không muốn ở nơi nhận vật nuôi, cần phòng đôi trong phố cổ.", "positives": ["h05"], "negatives": ["h06"]}

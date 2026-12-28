@@ -1,0 +1,17 @@
+{"id": "t01", "category": "Bờ hồ", "query": "Cả nhà bốn người kèm một chú chó muốn ngắm hồ từ phòng.", "positives": ["h01"], "negatives": ["h02", "h04"]}
+{"id": "t02", "category": "Bờ hồ", "query": "Bờ Hồ có chỗ cho bốn khách có bể bơi mà không cho nuôi mèo không?", "positives": ["h02"], "negatives": ["h01"]}
+{"id": "t03", "category": "Bờ hồ", "query": "Hai người mang mèo đến Bờ Hồ, ngân sách tối đa 700 nghìn.", "positives": ["h03"], "negatives": ["h01", "h04"]}
+{"id": "t04", "category": "Bờ hồ", "query": "Cần suite ven hồ có đường dốc cho người đi xe lăn.", "positives": ["h04"], "negatives": ["h02"]}
+{"id": "t05", "category": "Phố cổ", "query": "Phòng đôi khu Phố Cổ dưới 600 nghìn có thang máy.", "positives": ["h05"], "negatives": ["h06"]}
+{"id": "t06", "category": "Phố cổ", "query": "Ở phố cổ với cún, hai người cần phòng đôi kèm ăn sáng.", "positives": ["h06"], "negatives": ["h05", "h08"]}
+{"id": "t07", "category": "Phố cổ", "query": "Phố Cổ có phòng cho bốn khách và nhà tắm dùng được với xe lăn?", "positives": ["h07"], "negatives": ["h08"]}
+{"id": "t08", "category": "Phố cổ", "query": "Gia đình bốn người ở Phố Cổ muốn ăn sáng tại khách sạn và mang mèo.", "positives": ["h08"], "negatives": ["h07"]}
+{"id": "t09", "category": "Bãi Đông", "query": "Phòng đôi ngắm biển, có bể bơi và không nhận chó.", "positives": ["h09"], "negatives": ["h10", "h11"]}
+{"id": "t10", "category": "Bãi Đông", "query": "Tìm phòng đôi ở Bãi Đông dưới 800 nghìn có ăn sáng.", "positives": ["h10"], "negatives": ["h09"]}
+{"id": "t11", "category": "Bãi Đông", "query": "Cả nhà cần lối xe lăn và phòng nhìn biển cho bốn người.", "positives": ["h11"], "negatives": ["h12"]}
+{"id": "t12", "category": "Bãi Đông", "query": "Bãi Đông có phòng gia đình nhìn vườn cho mang chó chứ?", "positives": ["h12"], "negatives": ["h11"]}
+{"id": "t13", "category": "Đồi Thông", "query": "Cặp đôi muốn ban công trên Đồi Thông, không cần kèm ăn sáng, dưới 750 nghìn.", "positives": ["h13"], "negatives": ["h14"]}
+{"id": "t14", "category": "Đồi Thông", "query": "Đồi Thông có phòng đôi hướng núi nhận mèo không?", "positives": ["h14"], "negatives": ["h13"]}
+{"id": "t15", "category": "Đồi Thông", "query": "Muốn tự nấu ăn trên đồi, phòng gia đình có cảnh núi.", "positives": ["h15"], "negatives": ["h16"]}
+{"id": "t16", "category": "Đồi Thông", "query": "Bốn người có chó nhỏ muốn bếp riêng ở Đồi Thông.", "positives": ["h16"], "negatives": ["h15"]}
+{"id": "t17", "category": "Phố cổ", "query": "Cho xem các phòng đôi Phố Cổ có bữa sáng.", "positives": ["h05", "h06"]}

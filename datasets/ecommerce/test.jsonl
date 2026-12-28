@@ -1,0 +1,8 @@
+{"id": "e24", "category": "Đổi trả", "query": "Mặc thử không cài nổi nút, có mất phí lấy cái to hơn không?", "positives": ["doi"], "negatives": ["size", "tra"]}
+{"id": "e25", "category": "Đổi trả", "query": "Áo giao tới bị sút đường chỉ thì bên nào chịu tiền gửi ngược lại?", "positives": ["loi"], "negatives": ["tra", "bh"]}
+{"id": "e26", "category": "Thanh toán", "query": "Yêu cầu hoàn được duyệt hôm qua mà tài khoản vẫn chưa tăng, thường chờ bao lâu?", "positives": ["hoan"], "negatives": ["the"]}
+{"id": "e27", "category": "Đơn hàng", "query": "Đổi kế hoạch rồi, đơn đang chờ lấy thì thao tác hủy thế nào?", "positives": ["huy"], "negatives": ["chan"]}
+{"id": "e28", "category": "Vận chuyển", "query": "Cần nhận gấp trong hai tiếng, đơn giá cao có được miễn cước không?", "positives": ["nhanh"], "negatives": ["ship"]}
+{"id": "e29", "category": "Tư vấn", "query": "Chưa mua lần nào, muốn shop đoán size thì em cung cấp thông tin gì?", "positives": ["size"], "negatives": ["doi"]}
+{"id": "e30", "category": "Vận chuyển", "query": "Tôi muốn so sánh thời gian và chi phí các kiểu giao hàng.", "positives": ["nhanh", "ship"], "negatives": ["theodoi"]}
+{"id": "e31", "category": "Thanh toán", "query": "Đơn ba triệu trả tiền khi hàng tới có được chấp nhận không?", "positives": ["cod"], "negatives": ["the"]}

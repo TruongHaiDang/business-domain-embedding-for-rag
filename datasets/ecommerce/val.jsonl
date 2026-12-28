@@ -1,0 +1,6 @@
+{"id": "e18", "category": "Đổi trả", "query": "Còn nguyên nhãn, thử thấy rộng thì hạn đổi cỡ là mấy hôm?", "positives": ["doi"], "negatives": ["tra", "size"]}
+{"id": "e19", "category": "Vận chuyển", "query": "Đơn 600 nghìn giao thường mất mấy ngày và có tính cước không?", "positives": ["ship"], "negatives": ["nhanh"]}
+{"id": "e20", "category": "Đơn hàng", "query": "Hàng đã lên xe rồi có cách nào huỷ không shop?", "positives": ["chan"], "negatives": ["huy"]}
+{"id": "e21", "category": "Bảo hành", "query": "Muốn bảo hành dây kéo phải giữ giấy tờ nào?", "positives": ["bh"], "negatives": ["loi"]}
+{"id": "e22", "category": "Thanh toán", "query": "Tôi có thể dùng thẻ hay phải đợi giao rồi đưa tiền mặt?", "positives": ["the", "cod"], "negatives": ["hoan"]}
+{"id": "e23", "category": "Tư vấn", "query": "Mẫu áo nào thấm hút tốt để đi bộ dưới nắng?", "positives": ["vai"], "negatives": ["cham"]}

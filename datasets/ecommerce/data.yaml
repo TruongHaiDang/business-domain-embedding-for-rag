@@ -1,0 +1,8 @@
+name: ecommerce
+description: Fictional Vietnamese demo only - Customer support at Mây Vải
+language: vi
+task: qa_retrieval
+corpus: corpus.jsonl
+train: train.jsonl
+val: val.jsonl
+test: test.jsonl

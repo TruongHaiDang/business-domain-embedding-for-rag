@@ -1,0 +1,8 @@
+{"id": "t24", "category": "Bờ hồ", "query": "Tối đa 900 nghìn, muốn nhìn ra hồ và tránh khách sạn cho mang động vật.", "positives": ["h02"], "negatives": ["h01"]}
+{"id": "t25", "category": "Phố cổ", "query": "Bố mẹ và hai bé ở Phố Cổ cần thang máy, giá dưới một triệu, có đồ ăn sáng.", "positives": ["h08"], "negatives": ["h07"]}
+{"id": "t26", "category": "Bãi Đông", "query": "Hai đứa muốn mở cửa thấy biển, không thích có hồ bơi.", "positives": ["h10"], "negatives": ["h09"]}
+{"id": "t27", "category": "Đồi Thông", "query": "Tìm các căn trên đồi đủ chỗ bốn khách, có thể tự làm bữa tối.", "positives": ["h15", "h16"], "negatives": ["h14"]}
+{"id": "t28", "category": "Bờ hồ", "query": "Ở khu Bờ Hồ với chó, muốn xuống bơi ngay trong khách sạn, chấp nhận 1,5 triệu.", "positives": ["h04"], "negatives": ["h01", "h02"]}
+{"id": "t29", "category": "Bãi Đông", "query": "Có nơi nào ở Bãi Đông nhìn ra biển cho bốn người mà không nhận thú cưng?", "positives": ["h11"], "negatives": ["h12", "h09"]}
+{"id": "t30", "category": "Đồi Thông", "query": "Cần phòng hai người trên núi có ăn sáng, ban công và được dắt cún theo.", "positives": ["h14"], "negatives": ["h13"]}
+{"id": "t31", "category": "Phố cổ", "query": "Các lựa chọn nào ở Phố Cổ vừa cho mang mèo vừa có ăn sáng, không giới hạn loại phòng?", "positives": ["h06", "h08"], "negatives": ["h05"]}
