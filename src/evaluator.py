@@ -58,7 +58,15 @@ def evaluate(encoder, data, split: str, args, output: Path | None = None) -> tup
     lookup = {key: i for i, key in enumerate(data.corpus)}
     refs = [{lookup[key] for key in q["positives"]} for q in rows]
     results = []
-    ranking = search(qv, dv, max(10, getattr(args, "top_k", 10)), args.chunk_size, args.batch_size, refs)
+    ranking = search(
+        qv,
+        dv,
+        max(10, getattr(args, "top_k", 10)),
+        args.chunk_size,
+        args.batch_size,
+        refs,
+        device=args.device,
+    )
     for q, (indices, scores, rank) in zip(rows, ranking, strict=True):
         retrieved = [docs[i]["id"] for i in indices]
         results.append(

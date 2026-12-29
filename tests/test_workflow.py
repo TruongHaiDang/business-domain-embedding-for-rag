@@ -166,3 +166,36 @@ def test_resume_matches_uninterrupted(tmp_path, tiny):
             a = SentenceTransformer(str(full / f"weights/{name}"), device="cpu", local_files_only=True)
             b = SentenceTransformer(str(restart / f"weights/{name}"), device="cpu", local_files_only=True)
             assert all(torch.equal(x, y) for x, y in zip(a.parameters(), b.parameters()))
+
+
+@pytest.mark.parametrize("device", ["cuda", "mps"])
+def test_gpu_training_and_search(tmp_path, tiny, device):
+    from src.retrieval import search
+
+    backend = torch.cuda if device == "cuda" else torch.backends.mps
+    if not backend.is_available():
+        pytest.skip(f"{device} unavailable")
+    args = parse_args(
+        "train",
+        [
+            "--model",
+            tiny,
+            "--data",
+            DATA,
+            "--offline",
+            "--device",
+            device,
+            "--epochs",
+            "1",
+            "--batch-size",
+            "2",
+            "--project",
+            str(tmp_path),
+        ],
+    )
+    train(args)
+    assert (tmp_path / "train/exp/weights/best/model.safetensors").is_file()
+    q = np.eye(2, dtype=np.float32)
+    docs = q[[0, 0, 0, 1]]
+    hits = list(search(q, docs, 2, 2, 2, [{3}, {2}], device=device))
+    assert hits == [([0, 1], [1.0, 1.0], 4), ([3, 0], [1.0, 0.0], 4)]

@@ -1,0 +1,8 @@
+device: cuda
+precision: fp16
+epochs: 5
+patience: 5
+batch_size: 8
+max_seq_length: 256
+project: runs/colab-pilot
+name: joint-t4

@@ -16,7 +16,7 @@ python -m pip check
 python -m pytest -q
 ```
 
-On Windows activate with `.venv\Scripts\activate`. For NVIDIA hardware install a CUDA-enabled PyTorch build compatible with your driver. Auto detection prefers CUDA, then Apple Silicon MPS, then CPU. Force a device with `--device cuda`, `--device mps` or `--device cpu`. Training uses FP16 with gradient scaling on CUDA by default, FP32 on MPS and CPU. CUDA BF16 requires hardware support. Evaluation and prediction use the encoder's normal inference precision.
+On Windows activate with `.venv\Scripts\activate`. For NVIDIA hardware install a CUDA-enabled PyTorch build compatible with your driver. Auto detection prefers CUDA, then Apple Silicon MPS, then CPU. Force a device with `--device cuda`, `--device mps` or `--device cpu`. Training uses FP16 with gradient scaling on CUDA by default, FP32 on MPS and CPU. CUDA BF16 requires hardware support. Evaluation and prediction use the encoder's normal inference precision. Search computes cosine scores on the selected device in document chunks and ranks results on CPU to preserve corpus order for ties.
 
 The first use of a Hub ID needs internet access. Model downloads are cached in `models/hub/` relative to the working directory. To work offline, add `--offline` after the model has been loaded once, or specify a complete local Sentence Transformers directory with `--model`. Validation alone downloads tokenizer and configuration files, which are insufficient for inference. The tests build a tiny random BERT locally and need no pretrained weights.
 
@@ -97,6 +97,7 @@ Keep paraphrase families in one split. Review attributes and exclusions against 
 ## Train and resume
 
 ```sh
+python train.py --config configs/colab-t4.yaml --data datasets/ecommerce/data.yaml datasets/hotel/data.yaml
 python train.py --config configs/default.yaml --data datasets/ecommerce/data.yaml --epochs 10 --batch-size 16 --gradient-accumulation-steps 2 --name shop
 python train.py --data datasets/hotel/data.yaml --loss triplet --epochs 3 --name rooms
 python train.py --data datasets/ecommerce/data.yaml datasets/hotel/data.yaml --sampling-ratios 3 2 --loss cached_multiple_negatives_ranking --name combined

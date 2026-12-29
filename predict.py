@@ -47,7 +47,9 @@ def run() -> None:
             if not nonempty(query):
                 raise ValueError("Query cannot be empty")
             qv = encoder.encode([query], True)
-            indices, scores, _ = next(search(qv, dv, args.top_k, args.chunk_size, args.batch_size))
+            indices, scores, _ = next(
+                search(qv, dv, args.top_k, args.chunk_size, args.batch_size, device=args.device)
+            )
             hits = []
             print(query)
             for rank, (idx, score) in enumerate(zip(indices, scores), 1):

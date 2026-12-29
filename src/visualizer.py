@@ -350,7 +350,9 @@ def diagnostics(rows, docs, qv, dv, args, out: Path) -> None:
     plot.update_layout(title=title, barmode="overlay")
     save(fig, out / "margins", plot)
     q = chosen[0]
-    indices, scores, _ = next(search(qv[qi[:1]], dv, args.top_k, args.chunk_size, args.batch_size))
+    indices, scores, _ = next(
+        search(qv[qi[:1]], dv, args.top_k, args.chunk_size, args.batch_size, device=args.device)
+    )
     ranks = [
         dict(document=docs[i]["id"], text=docs[i]["text"], cosine=s, role=role(q, docs[i]["id"]))
         for i, s in zip(indices, scores)

@@ -6,6 +6,7 @@ import tempfile
 from pathlib import Path
 
 import numpy as np
+import torch
 
 from .utils import fingerprint
 
@@ -44,16 +45,27 @@ def search(
     chunk_size: int,
     batch_size: int,
     relevant: list[set[int]] | None = None,
+    *,
+    device: str = "cpu",
 ):
     """Yield top indices, scores and exact first-hit rank, including hits below k."""
+    def score_block(batch, offset):
+        chunk = docs[offset : offset + chunk_size]
+        if device == "cpu":
+            return batch @ chunk.T
+        vectors = torch.as_tensor(chunk, device=device)
+        return (batch @ vectors.T).cpu().numpy()
+
     for start in range(0, len(queries), batch_size):
         batch = queries[start : start + batch_size]
+        if device != "cpu":
+            batch = torch.as_tensor(batch, device=device)
         scores = np.empty((len(batch), 0), dtype=docs.dtype)
         indices = np.empty((len(batch), 0), dtype=int)
         best = np.full(len(batch), -np.inf)
         first = np.full(len(batch), len(docs), dtype=int)
         for offset in range(0, len(docs), chunk_size):
-            block = batch @ docs[offset : offset + chunk_size].T
+            block = score_block(batch, offset)
             ids = np.arange(offset, offset + block.shape[1])
             if relevant is not None:
                 for i in range(len(batch)):
@@ -80,7 +92,7 @@ def search(
             # Reuse the same GEMM shape to preserve floating-point ties.
             if missed:
                 for offset in range(0, len(docs), chunk_size):
-                    block = batch @ docs[offset : offset + chunk_size].T
+                    block = score_block(batch, offset)
                     ids = np.arange(offset, offset + block.shape[1])
                     for i in missed:
                         ranks[i] += int(
